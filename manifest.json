@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0",
+  "slug": "whatsapp-bot-revenue-sprint",
+  "name": "WhatsApp Bot Revenue Sprint",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • WhatsApp Chatbot ROI Booster",
+  "pitch_summary": "Projete até R$ 5.000 de receita extra por mês em 10 segundos e reduza o custo de aquisição em 30%, garantindo retorno em menos de 30 dias.",
+  "price_display": "$29/mo",
+  "actions": [
+    "calculate_roi",
+    "generate_share_card",
+    "schedule_weekly_alert"
+  ],
+  "sample_payload": {
+    "avg_daily_chats": 120,
+    "conversion_rate_percent": 4.5,
+    "avg_order_value": 85.0,
+    "chatbot_monthly_cost": 49.9,
+    "current_monthly_sales": 12000.0
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/whatsapp-bot-revenue-sprint/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Descubra seu ganho extra em 10 segundos – sem login!",
+  "aha_metric_label": "Receita Extra Prevista/Mês",
+  "free_tier_limit": "5 simulações gratuitas/mês",
+  "paywall_trigger": "Ao clicar em 'Ver detalhamento completo' ou salvar o cartão de resultado",
+  "pricing_anchor_roi": "R$ 149/ano – paga menos que 1% da receita extra projetada de R$ 5 mil+",
+  "faq_items": [
+    {
+      "question": "O que preciso inserir para calcular o ROI?",
+      "answer": "Basta informar chats diários, taxa de conversão, ticket médio, custo do bot e vendas atuais."
+    },
+    {
+      "question": "Preciso conectar minha conta do WhatsApp?",
+      "answer": "Não, a simulação funciona sem login; a conexão opcional permite monitoramento automático."
+    },
+    {
+      "question": "Como o cálculo é feito?",
+      "answer": "Usamos fórmula baseada em volume de conversas, taxa de conversão e ticket médio, descontando custos do bot."
+    },
+    {
+      "question": "Posso receber alertas semanais?",
+      "answer": "Sim, ao assinar você recebe notificações no WhatsApp com novas projeções e sugestões de otimização."
+    }
+  ],
+  "seo_keywords": [
+    "WhatsApp chatbot ROI calculator",
+    "WhatsApp Business revenue estimator",
+    "WhatsApp sales boost tool",
+    "WhatsApp Cloud API profit calculator",
+    "WhatsApp chatbot cost benefit"
+  ],
+  "whatsapp_share_text": "🚀 Meu chatbot no WhatsApp pode gerar R$ 2.300 extra por mês! Teste agora e veja seu número em 10 segundos: https://example.com/whatsapp-bot-roi",
+  "critic_score": 84,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 16,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 10,
+    "low_marketplace_gatekeeping": 20
+  }
+}
